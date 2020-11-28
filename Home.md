@@ -1,0 +1,3 @@
+# Welcome to the Osu-Machine wiki!
+
+Just tidying things up brb...
